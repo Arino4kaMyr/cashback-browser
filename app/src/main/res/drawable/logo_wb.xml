@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Замени этот файл: положи logo_wb.png в папку res/drawable/ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="32dp"
+    android:viewportWidth="80"
+    android:viewportHeight="32">
+    <path android:fillColor="#CB11AB"
+        android:pathData="M0,4 Q0,0 4,0 L76,0 Q80,0 80,4 L80,28 Q80,32 76,32 L4,32 Q0,32 0,28 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,8 L18,8 L22,20 L26,8 L34,8 L38,20 L42,8 L50,8 L42,24 L34,24 L30,14 L26,24 L18,24 Z
+                          M54,8 L54,24 L66,24 Q72,24 72,18 Q72,14 68,13 Q70,12 70,9 Q70,8 66,8 Z
+                          M59,12 L63,12 Q64,12 64,13.5 Q64,15 63,15 L59,15 Z
+                          M59,18 L63,18 Q65,18 65,20 Q65,22 63,22 L59,22 Z" />
+</vector>

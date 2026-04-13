@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App palette -->
+    <color name="bg_main">#EEF0F8</color>
+    <color name="accent">#5762F5</color>
+    <color name="accent_dark">#3D4BD6</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#8A8FAD</color>
+    <color name="card_bg">#FFFFFFFF</color>
+
+    <!-- Cashback green -->
+    <color name="green_cashback">#1DC469</color>
+    <color name="green_cashback_dark">#15A356</color>
+    <color name="green_cashback_light">#E6F9EF</color>
+
+    <!-- Marketplace brand colors -->
+    <color name="ozon_blue">#0069FF</color>
+    <color name="ozon_bg">#E5EFFE</color>
+    <color name="wb_purple">#A50AD3</color>
+    <color name="wb_bg">#F3E5FA</color>
+    <color name="market_orange">#FF9500</color>
+    <color name="market_bg">#FFF3E0</color>
+    <color name="lamoda_dark">#1A1A1A</color>
+    <color name="lamoda_bg">#F0F0F0</color>
+    <color name="mega_orange">#F74C00</color>
+    <color name="mega_bg">#FFECE5</color>
+
+    <!-- Progress -->
+    <color name="progress_track">#E0E4F0</color>
+    <color name="progress_fill">#4CAF50</color>
+
+    <!-- Nav bar -->
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_icon">#9AA0BE</color>
+    <color name="nav_active">#5762F5</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Замени этот файл: положи logo_ozon.png в папку res/drawable/ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="32dp"
+    android:viewportWidth="120"
+    android:viewportHeight="32">
+    <path android:fillColor="#0069FF"
+        android:pathData="M0,4 Q0,0 4,0 L116,0 Q120,0 120,4 L120,28 Q120,32 116,32 L4,32 Q0,32 0,28 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M14,10 L14,22 L18,22 L18,17 L26,17 L26,22 L30,22 L30,10 L26,10 L26,14 L18,14 L18,10 Z
+                          M34,10 L34,22 L50,22 L50,10 Z M38,14 L46,14 L46,18 L38,18 Z
+                          M54,10 L54,22 L70,22 L70,19 L58,19 L58,10 Z
+                          M74,22 L74,10 L78,10 L78,19 L86,19 L86,10 L90,10 L90,22 Z
+                          M94,10 L94,22 L110,22 L110,10 Z M98,14 L106,14 L106,18 L98,18 Z" />
+</vector>

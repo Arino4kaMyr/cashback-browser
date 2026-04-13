@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_main">
+
+    <!-- Заголовок и подзаголовок -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="20dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+    <!-- ===== СПИСОК МАРКЕТПЛЕЙСОВ (страницы 0 и 1) ===== -->
+    <LinearLayout
+        android:id="@+id/marketplaceList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="20dp"
+        android:visibility="gone">
+
+        <!-- OZON | замени logo_ozon.png в папке drawable -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_marketplace_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_weight="1"
+                android:src="@drawable/logo_ozon"
+                android:scaleType="fitStart"
+                android:contentDescription="OZON" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_percent_badge"
+                android:text="до 3%"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp" />
+        </LinearLayout>
+
+        <!-- WB | замени logo_wb.png -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_marketplace_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_weight="1"
+                android:src="@drawable/logo_wb"
+                android:scaleType="fitStart"
+                android:contentDescription="Wildberries" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_percent_badge"
+                android:text="до 2.5%"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp" />
+        </LinearLayout>
+
+        <!-- Маркет | замени logo_market.png -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_marketplace_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_weight="1"
+                android:src="@drawable/logo_market"
+                android:scaleType="fitStart"
+                android:contentDescription="Яндекс Маркет" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_percent_badge"
+                android:text="до 2%"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp" />
+        </LinearLayout>
+
+        <!-- lamoda | замени logo_lamoda.png -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_marketplace_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_weight="1"
+                android:src="@drawable/logo_lamoda"
+                android:scaleType="fitStart"
+                android:contentDescription="lamoda" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_percent_badge"
+                android:text="до 4%"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp" />
+        </LinearLayout>
+
+        <!-- МегаМаркет | замени logo_mega.png -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_marketplace_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="28dp"
+                android:layout_weight="1"
+                android:src="@drawable/logo_mega"
+                android:scaleType="fitStart"
+                android:contentDescription="МегаМаркет" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_percent_badge"
+                android:text="до 2%"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ===== ИЛЛЮСТРАЦИЯ страница 1 ===== -->
+    <!-- Положи ob_image_page1.png в папку drawable -->
+    <ImageView
+        android:id="@+id/page1Illustration"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ob_image_page1"
+        android:scaleType="fitCenter"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:contentDescription="Иллюстрация 1"
+        android:visibility="gone" />
+
+    <!-- ===== ИЛЛЮСТРАЦИЯ страница 2 ===== -->
+    <!-- Положи ob_image_page2.png в папку drawable -->
+    <ImageView
+        android:id="@+id/page2Illustration"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ob_image_page2"
+        android:scaleType="fitCenter"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:contentDescription="Иллюстрация 2"
+        android:visibility="gone" />
+
+    <!-- ===== ИЛЛЮСТРАЦИЯ ИИ (страница 3) ===== -->
+    <!-- Замени ob_image_ai.png в папке drawable — картинка займёт всё свободное место -->
+    <ImageView
+        android:id="@+id/aiIllustration"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ob_image_ai"
+        android:scaleType="fitCenter"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:contentDescription="AI иллюстрация"
+        android:visibility="gone" />
+
+    <!-- ===== ИЛЛЮСТРАЦИЯ КОШЕЛЬКА (страница 3) ===== -->
+    <!-- Замени ob_image_wallet.png в папке drawable — картинка займёт всё свободное место -->
+    <ImageView
+        android:id="@+id/walletIllustration"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ob_image_wallet"
+        android:scaleType="fitCenter"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:contentDescription="Кошелёк иллюстрация"
+        android:visibility="gone" />
+
+    <!-- ===== КАРТОЧКА БОНУСА (страницы 1 и 2) ===== -->
+    <LinearLayout
+        android:id="@+id/bonusCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_button_green"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="20dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+200 ₽"
+                android:textColor="@color/white"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="за первую покупку"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:text="🛍️"
+            android:textSize="28sp" />
+    </LinearLayout>
+
+    <!-- Пространство снизу -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="12dp" />
+
+</LinearLayout>

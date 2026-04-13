@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Замени этот файл: положи logo_lamoda.png в папку res/drawable/ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="32dp"
+    android:viewportWidth="120"
+    android:viewportHeight="32">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M0,0 L120,0 L120,32 L0,32 Z" />
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M8,8 L8,24 L12,24 L12,8 Z
+                          M16,8 L16,24 L28,24 Q34,24 34,18 Q34,14 30,13 Q32,12 32,9 Q32,8 28,8 Z
+                          M20,11 L26,11 Q28,11 28,13 Q28,15 26,15 L20,15 Z
+                          M20,18 L26,18 Q29,18 29,20 Q29,22 26,22 L20,22 Z
+                          M38,24 L38,8 L42,8 L42,20 L52,20 L52,24 Z
+                          M58,8 L58,24 L74,24 L74,8 Z M62,12 L70,12 L70,20 L62,20 Z
+                          M78,24 L78,8 L82,8 L90,20 L90,8 L94,8 L94,24 L90,24 L82,12 L82,24 Z
+                          M98,8 L98,24 L114,24 L114,8 Z M102,12 L110,12 L110,20 L102,20 Z" />
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Замени этот файл: положи logo_mega.png в папку res/drawable/ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="32dp"
+    android:viewportWidth="140"
+    android:viewportHeight="32">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M0,0 L140,0 L140,32 L0,32 Z" />
+    <!-- Иконка -->
+    <path android:fillColor="#F74C00"
+        android:pathData="M4,16 A8,8 0 0,1 20,16 A8,8 0 0,1 4,16 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M8,12 L12,20 L16,12 L12,14 Z" />
+    <!-- Текст МегаМаркет -->
+    <path android:fillColor="#21272A"
+        android:pathData="M24,24 L24,8 L28,8 L32,18 L36,8 L40,8 L40,24 L37,24 L37,14 L33,24 L31,24 L27,14 L27,24 Z
+                          M44,12 L44,24 L60,24 L60,22 L48,22 L48,19 L58,19 L58,17 L48,17 L48,14 L60,14 L60,12 Z
+                          M62,18 Q62,12 68,12 Q72,12 73,15 L70,16 Q70,14 68,14 Q65,14 65,18 Q65,22 68,22 Q70,22 70,20 L68,20 L68,18 L73,18 L73,24 L71,24 L71,22 Q70,24 67,24 Q62,24 62,18 Z
+                          M78,12 L78,24 L94,24 L94,22 L82,22 L82,19 L92,19 L92,17 L82,17 L82,14 L94,14 L94,12 Z
+                          M98,12 L98,24 L102,24 L102,19 Q102,16 105,16 Q108,16 108,19 L108,24 L112,24 L112,18 Q112,13 107,13 Q104,13 102,15 L102,12 Z
+                          M114,12 L114,24 L130,24 L130,22 L118,22 L118,19 L128,19 L128,17 L118,17 L118,14 L130,14 L130,12 Z
+                          M134,14 L131,14 L131,12 L140,12 L140,14 L137,14 L137,24 L134,24 Z" />
+</vector>

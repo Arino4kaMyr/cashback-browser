@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кешбэк Браузер</string>
+
+    <!-- Onboarding -->
+    <string name="ob1_title">Кэшбэк рублями\nза покупки на Ozon, WB\nи других маркетплейсах</string>
+    <string name="ob1_subtitle">% зависит от категории товара</string>
+    <string name="ob3_title">ИИ Ассистент на каждом сайте</string>
+    <string name="ob3_subtitle">Сравнивай товары, цены между магазинами и пиши вопросы ИИ</string>
+    <string name="ob4_title">Зарабатывай,\nпока шопишь</string>
+    <string name="ob4_subtitle">Бонусы за выполненные задания</string>
+
+    <string name="btn_next">Далее</string>
+    <string name="btn_start_shopping">Начать шопинг</string>
+    <string name="btn_start">Начать</string>
+    <string name="btn_skip">Пропустить</string>
+
+    <!-- Home screen -->
+    <string name="search_hint">Поиск магазинов и товаров</string>
+    <string name="welcome_back">Рады видеть тебя снова 👋</string>
+    <string name="accumulated_label">Накоплено для вывода</string>
+    <string name="balance_home">145 / 600 ₽</string>
+
+    <!-- Balance screen -->
+    <string name="cashback_header">Кешбэк</string>
+    <string name="balance_amount">150 ₽</string>
+    <string name="balance_progress_label">Накоплено для вывода</string>
+    <string name="balance_progress_value">150 / 600 ₽</string>
+    <string name="setup_card">Оформите карту для вывода</string>
+    <string name="daily_bonus_title">Ежедневный бонус</string>
+    <string name="btn_claim_bonus">Забрать 5 ₽</string>
+    <string name="wheel_title">Колесо удачи</string>
+    <string name="wheel_subtitle">Крути дважды в час – выиграй 2х ускорение или промокод</string>
+    <string name="tasks_title">Задания</string>
+
+    <!-- Tasks -->
+    <string name="task1_title">Первая покупка</string>
+    <string name="task1_desc">Соверши покупку от 200Р через браузер</string>
+    <string name="task1_reward">+200 ₽</string>
+    <string name="task2_title">Оставайся с нами</string>
+    <string name="task2_desc">Сделай браузером по умолчанию</string>
+    <string name="task2_reward">+20 ₽</string>
+    <string name="task3_title">Бонус за авторизацию</string>
+    <string name="task3_desc">Выполнено 3/5 сайтов</string>
+    <string name="task3_reward">+100 ₽</string>
+</resources>
